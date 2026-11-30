@@ -1,5 +1,13 @@
 [
   {
+    "slug": "xuexiao",
+    "title": "雪鸮",
+    "path": "research/xuexiao",
+    "readme": "research/xuexiao/README.md",
+    "updated_at": "2026-11-30",
+    "summary": "对标 AI 在已有产品里改功能区块并独立发布的公开案例。Rough 最接近契约和托管发布，Sidekick 是商家在改现有店铺，Coframe 有选版闭环但收益为厂商自报。"
+  },
+  {
     "slug": "_example-topic",
     "title": "示例主题",
     "path": "research/_example-topic",

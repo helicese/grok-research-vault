@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-11-04",
+  "updated_at": "2026-11-30",
   "entries": [
+    {
+      "topic": "xuexiao",
+      "date": "2026-11-30",
+      "path": "research/xuexiao/notes/2026-11-30-x-production-block-cases.md",
+      "summary": "公开材料里，Rough 最接近「宿主定契约、使用者在已有页面里发布功能」；Shopify Sidekick 是商家真的在改现有店铺；Coframe 有生成、批准、实验、再改的闭环，但收益是厂商自报且只覆盖胜出版。没有一份公开案例同时给出功能区块、业务写入、产运独立发版次数、曝光日志和带样本量的对照结果。"
+    },
     {
       "topic": "_example-topic",
       "date": "2026-11-04",
